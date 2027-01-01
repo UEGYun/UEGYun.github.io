@@ -6,6 +6,7 @@
 <br>
 <br>[ Game - ZEUS :오만의 신 ]
 <br>https://github.com/UEGYun/UEGYun.github.io/blob/main/ko/game/mmo/zeus/
+<br>https://github.com/UEGYun/UEGYun.github.io/blob/main/ko/game/mmo/zeus/guild/
 <br>
 <br>[ Game - the starlight ]
 <br>https://github.com/UEGYun/UEGYun.github.io/blob/main/ko/game/mmo/the_starlight/quest/toDay.txt
